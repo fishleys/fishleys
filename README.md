@@ -1,5 +1,5 @@
 # 💫 About Me:
-📗 Learning Pytorch<br>🔐 Designing Password manager<br>❌ Future projects: tic-tac-toe
+📗 Learning Pytorch<br>❌ Future projects: tic-tac-toe
 
 
 ## 🌐 Socials:
